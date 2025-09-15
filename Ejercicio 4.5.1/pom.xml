@@ -16,7 +16,7 @@
 		<!-- Dependencia principal de Spring Boot -->
 		<dependency>
 			<groupId>org.springframework.boot</groupId>
-			<artifactId>spring-boot-starter</artifactId>
+			<artifactId>spring-boot-starter-web</artifactId>
 		</dependency>
 
 		<!-- Dependencia para pruebas con Spring Boot (JUnit 5 incluido) -->
@@ -41,7 +41,7 @@
 				<groupId>org.springframework.boot</groupId>
 				<artifactId>spring-boot-maven-plugin</artifactId>
 				<configuration>
-					<mainClass>edu.eci.arsw.Esquemas.Redes.Clientes.Servicios.ServerApplication</mainClass>
+					<mainClass>edu.eci.arsw.Esquemas.Redes.Clientes.Servicios.WebServerMultiApplication</mainClass>
 				</configuration>
 			</plugin>
 		</plugins>
